@@ -8,9 +8,19 @@ Occupational voice users (including teachers, lawyers, and politicians) experien
 
 Using Senator Cory Booker’s 3/31-4/1/2025 Senate floor speech (which had a 25 hours, 5 minutes, and 59 seconds' total duration and ≈13 hours of cumulative active speech interspersed with procedural breaks) as a natural case study, this project investigates how prolonged vocal loading alters acoustic voice markers over time.
 
+<img width="359" height="237" alt="image" src="https://github.com/user-attachments/assets/33ee1fdf-c81c-4a34-a1ad-3b6171a44434" />
+
+
+<img width="400" height="237" alt="image" src="https://github.com/user-attachments/assets/e3f3170e-ca52-4b48-a600-8d9bd40d0113" />
+
 ## Python data-handling pipeline
 
-(describe each file & what it does)
+1. obtain audio source / senate floor recording data
+
+2. compile when booker talks into timestamps.csv
+<img width="304" height="353" alt="image" src="https://github.com/user-attachments/assets/9f6f9688-3700-48cc-b27f-cba3b3d9660f" />
+
+3. 
 
 ## Preliminary findings & visualizations
 
