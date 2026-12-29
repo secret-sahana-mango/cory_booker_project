@@ -1,4 +1,4 @@
-# Acoustic Analysis of Extreme Vocal Loading During Senator Cory Booker’s 25-Hour Floor Speech
+# Acoustic Analysis of Vocal Loading During Senator Cory Booker’s 25-Hour Floor Speech
 
 _Collaborative speech-science project with Northwestern University’s SoundBrain Lab (Manuscript in preparation for the Journal of the Acoustical Society of America)._
 
